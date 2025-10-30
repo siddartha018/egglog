@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 """
 This is a simple script to generate an AC benchmark for egglog.
 """
