@@ -150,6 +150,8 @@ def main(input_dir, output_dir):
 if __name__ == "__main__":
     import argparse
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Process JSON egraph timeline files.")
     parser.add_argument("input_dir", type=str, help="Path to the input directory containing JSON files.")
     parser.add_argument("output_dir", type=str, help="Path to the output directory to save processed JSON files.")

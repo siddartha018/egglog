@@ -1,6 +1,5 @@
 target/
 notes.md
-.vscode
 node_modules
 dist/
 pkg/
@@ -24,3 +23,4 @@ tests/*.json
 # poach
 out/
 /nightly
+config.bat
